@@ -181,6 +181,7 @@ img {
     color: #101216;
 }
 
+
 .boton:hover {
     background-color: #424246;
     color: #F1F3F5;
@@ -824,21 +825,6 @@ form {
     color: #F1F3F5;
     font-family: 'Figtree', sans-serif;
     font-size: 1.3rem;
-}
-
-.botonProyecto {
-    padding: 1rem 1.5rem;
-    border-radius: 6px;
-    background-color: #3B82F6;
-    color: #101216;
-    font-family: 'Figtree', sans-serif;
-    font-size: 1.5rem;
-    transition: background-color 0.3s ease, color 0.3s ease;
-}
-
-.botonProyecto:hover {
-    background-color: #424246;
-    color: #F1F3F5;
 }
 
 a {
