@@ -716,6 +716,11 @@ form {
     padding: 2rem;
 }
 
+.mainServicios h1 {
+    color: #3B82F6;
+    text-decoration: underline 4px;
+}
+
 .tituloHabiliadesServ {
     color: #3B82F6;
 }
@@ -760,6 +765,16 @@ form {
 .introProyectos h1 {
     color: #3B82F6;
     text-align: center;
+}
+
+.introProyectos h1::after {
+    content: "";
+    display: block;
+    width: 100px;
+    height: 3px;
+    background-color: #3B82F6;
+    margin: 0.8rem auto;
+    border-radius: 2rem;
 }
 
 .introProyectos p {
