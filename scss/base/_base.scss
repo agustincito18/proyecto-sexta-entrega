@@ -1,0 +1,32 @@
+@use "../utilities/variables" as*;
+
+//Tamaño estandar HTML 
+html {
+    font-size: 62.5%;
+}
+
+//------------------------
+
+// Estilo del body 
+body {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.35),
+            rgba(0, 0, 0, 0.55)),
+        url("../assets/background-img.jpg");
+    display: flex;
+    flex-direction: column;
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 100vh;
+
+}
+
+// 
+
+// Estilo de main
+main {
+    flex: 1;
+    width: 100%;
+}
+
+// ---------------

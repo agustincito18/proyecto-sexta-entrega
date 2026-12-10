@@ -1,0 +1,38 @@
+@use "../utilities/variables" as *;
+
+// Estilo de header
+header {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    background-color: $colorPrimario;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+// -----------------
+// Estilo logo
+.logo {
+    max-width: 12rem;
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+
+}
+
+//--------------
+
+// Para darle el color al menu hamburguesa
+.navbar-toggler-icon {
+    filter: invert(43%) sepia(87%) saturate(1800%) hue-rotate(202deg) brightness(100%) contrast(95%);
+}
+
+.menuHamb {
+    margin: 1.25rem;
+}
+
+// --------------

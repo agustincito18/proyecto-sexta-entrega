@@ -1,0 +1,20 @@
+{
+  "name": "primer-entrega",
+  "version": "1.0.0",
+  "description": "Portfolio personal desarrollado como proyecto final de Desarrollo Web en Coderhouse.",
+  "homepage": "https://github.com/agustincito18/proyecto-sexta-entrega#readme",
+  "bugs": {
+    "url": "https://github.com/agustincito18/proyecto-sexta-entrega/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/agustincito18/proyecto-sexta-entrega.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
