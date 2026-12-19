@@ -4,7 +4,7 @@
     flex-direction: $direccion ;
     justify-content: $justificar;
     align-items: $alinear;
-    gap: $gap ;
+    gap: $gap;
 }
 
 // Grid
@@ -16,6 +16,9 @@
     gap: $gap;
 }
 
-// @mixin escritorio () {
-//     @media (min-width:1024px)
-// }
+// MediaQuerys
+@mixin escritorio {
+    @media (min-width:1024px) {
+        @content;
+    }
+}

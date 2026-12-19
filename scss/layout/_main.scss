@@ -3,8 +3,6 @@
 
 .fotoMain {
     @include flex(column, null, null, null);
-    display: flex;
-    flex-direction: column;
     object-fit: cover;
     max-width: 100%;
     height: 500px;
@@ -78,5 +76,45 @@
         line-height: 1.8rem;
         color: $colorSexto;
         margin: 2rem;
+    }
+}
+
+.row1 {
+    grid-area: historia;
+
+}
+
+.col1 {
+    grid-area: formacion;
+}
+
+.col2 {
+    grid-area: intereses;
+}
+
+.col3 {
+    grid-area: experiencia;
+}
+
+@include escritorio {
+
+    .grillaHabilidades {
+        @include grid(repeat(3, 1fr), repeat(2, 1fr), "historia historia historia" "formacion intereses experiencia", 20px);
+        justify-content: center;
+        align-items: center;
+        padding: 2rem;
+
+    }
+
+    .sectionMain {
+        flex-direction: row;
+        justify-content: space-evenly;
+    }
+
+    .fotoMain {
+        flex-direction: row;
+        justify-content: center;
+        width: 600px;
+        height: 500px;
     }
 }
