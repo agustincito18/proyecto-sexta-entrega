@@ -39,3 +39,67 @@
     box-sizing: border-box;
     object-fit: contain;
 }
+
+// Cards servicios
+
+.cardImagenServicios {
+    width: 100%;
+    max-width: 500px;
+    background-color: $colorPrimero;
+    border: 1px solid $colorSegundo;
+    border-radius: 15px;
+    padding: 1rem;
+    overflow: hidden;
+
+    img {
+        display: block;
+        width: 100%;
+        height: 500px;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+}
+
+.imagenServicios {
+    width: 100%;
+
+    img {
+        width: 100%;
+        border-radius: 15px;
+        object-fit: cover;
+    }
+}
+
+// Cards proyectos
+
+.cardProyecto {
+    @include flex(column, null, null, null);
+    overflow: hidden;
+    background-color: $colorPrimero;
+    border: 1px solid $colorCuarto;
+    border-radius: 15px;
+}
+
+.imagenProyecto {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+
+.contenidoProyecto {
+    @include flex(column, null, flex-start, 1.5rem);
+    padding: 2rem;
+
+    h2 {
+        font-family: $fuenteTitulo;
+        font-size: 2.4rem;
+        color: $colorTercero;
+    }
+
+    p {
+        color: $colorSexto;
+        line-height: 1.6;
+    }
+}

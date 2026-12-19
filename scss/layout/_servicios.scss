@@ -1,2 +1,89 @@
 @use "../utilities/variables" as *;
 @use "../utilities/mixins" as *;
+
+.contenidoServicios {
+    @include flex(column, null, null, 2rem);
+
+    h2 {
+        font-family: $fuenteTitulo;
+        font-size: 2.8rem;
+        color: $colorCuarto;
+    }
+
+    &::after {
+        content: "";
+        display: block;
+        width: 10rem;
+        height: 3px;
+        background-color: $colorCuarto;
+        margin: 0.8rem 0;
+        border-radius: 2rem;
+        margin-top: 2rem;
+    }
+
+    p,
+    li {
+        font-family: $fuenteTexto;
+        font-size: 1.7rem;
+        line-height: 1.6;
+        color: $colorSexto;
+    }
+
+    ul {
+        @include flex(column, null, null, 1rem);
+        padding-left: 2rem;
+    }
+}
+
+.botonServicios {
+    display: inline-block;
+    width: fit-content;
+    padding: 1rem 1.5rem;
+    border-radius: 6px;
+    background-color: $colorSegundo;
+    color: $colorPrimero;
+    font-family: $fuenteTexto;
+    font-size: 1.5rem;
+    transition: background-color 0.3s ease, color 0.3s ease;
+
+    &:hover {
+        background-color: $colorQuinto;
+        color: $colorTercero;
+    }
+}
+
+.mainServicios {
+    @include flex(column, center, center, null);
+    padding: 2rem;
+
+    h1 {
+        color: $colorSegundo;
+        text-decoration: underline 4px;
+    }
+}
+
+.tituloHabiliadesServ {
+    color: $colorSegundo;
+}
+
+.anchoCarrusel {
+    width: 100%;
+    max-width: 600px;
+    padding: 1rem;
+
+}
+
+.carousel-item {
+    img {
+        display: block;
+        margin: 0 auto;
+        padding-top: 2rem;
+        padding-bottom: 2rem;
+    }
+}
+
+.divCarrusel {
+    @include flex(row, center, center, null);
+    max-width: 100%;
+    height: 100px;
+}
