@@ -735,31 +735,6 @@ form {
   transition: background-color 0.3s ease, color 0.3s ease, opacity 0.3s ease;
 }
 
-.sectionHabilidades {
-  display: grid;
-  grid-template-columns: 1fr;
-  grid-template-rows: 3fr;
-  grid-template-areas: "imgHt" "imgHi" "imgHd";
-  gap: 30px;
-  justify-content: space-between;
-  align-items: center;
-  text-align: center;
-  padding: 2rem;
-  margin: 5rem;
-}
-
-.imgHt {
-  grid-area: imgHt;
-}
-
-.imgHi {
-  grid-area: imgHi;
-}
-
-.imgHd {
-  grid-area: imgHd;
-}
-
 .articleHabilidades {
   display: flex;
   flex-direction: column;
