@@ -457,7 +457,7 @@
 
 /* Estilo al p del titulo */
 
-.boxTitulo p {
+/* .boxTitulo p {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -470,13 +470,12 @@
     color: #a5a4a4;
     text-align: center;
     line-height: 1.6;
-}
+} */
 
-*/
 /* -----------------------*/
 
 /* Aplicacion de GRID a la seccion de habilidades */
-.grillaHabilidades {
+/* .grillaHabilidades {
     display: grid;
     grid-template-columns: 1fr;
     grid-template-rows: repeat(4, 1fr);
@@ -489,7 +488,7 @@
     align-items: center;
     padding: 2rem;
     gap: 20px;
-}
+} */
 
 /* ---------------------------------------------- */
 
@@ -513,7 +512,7 @@
 
 /* ------------------------------------ */
 
-.articleHabilidadesSM {
+/* .articleHabilidadesSM {
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
@@ -544,11 +543,11 @@
     color: #2563EB;
     line-height: 1.6;
     font-weight: 400;
-}
+} */
 
 /* CSS | contacto.html  */
 
-.mainContacto {
+/* .mainContacto {
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
@@ -614,7 +613,7 @@
 
 form {
     margin-top: 2rem;
-}
+} */
 
 /* CSS | servicios.html  */
 /* SECCION PRINCIPAL DE SERVICIOS */

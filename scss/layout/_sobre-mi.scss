@@ -98,3 +98,27 @@
 }
 
 /* ------------------------------------ */
+
+.articleHabilidadesSM {
+    @include flex(column, flex-start, flex-start, null);
+    padding: 2rem;
+    border-radius: 15px;
+    background-color: $colorPrimero;
+
+
+    p {
+        @include flex(column, flex-start, flex-start, null);
+        font-family: $fuenteTexto;
+        font-weight: 400;
+        font-size: 1.7rem;
+        line-height: 1.8rem;
+        color: $colorSexto;
+        padding: 0;
+    }
+}
+
+.tituloHistoria {
+    color: $colorCuarto;
+    line-height: 1.6;
+    font-weight: 400;
+}

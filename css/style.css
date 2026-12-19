@@ -1,317 +1,463 @@
 @import url("https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
 /* Inicializar margenes del html */
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 /* ----------------------------- */
 html {
-  font-size: 62.5%;
+    font-size: 62.5%;
 }
 
 body {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.55)), url("../assets/background-img.jpg");
-  display: flex;
-  flex-direction: column;
-  background-size: cover;
-  background-attachment: fixed;
-  min-height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.55)), url("../assets/background-img.jpg");
+    display: flex;
+    flex-direction: column;
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 100vh;
 }
 
 main {
-  flex: 1;
-  width: 100%;
+    flex: 1;
+    width: 100%;
 }
 
 img {
-  max-width: 100%;
-  object-fit: cover;
+    max-width: 100%;
+    object-fit: cover;
 }
 
 p {
-  font-family: "Figtree", sans-serif;
-  font-weight: 400;
-  font-size: 1.7rem;
-  line-height: 1.8rem;
-  color: #F1F3F5;
-  text-align: left;
+    font-family: "Figtree", sans-serif;
+    font-weight: 400;
+    font-size: 1.7rem;
+    line-height: 1.8rem;
+    color: #F1F3F5;
+    text-align: left;
 }
 
 h1 {
-  font-family: "Space Grotesk", sans-serif;
-  font-weight: 700;
-  font-size: 5rem;
-  color: #F1F3F5;
-  padding-bottom: 2rem;
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 700;
+    font-size: 5rem;
+    color: #F1F3F5;
+    padding-bottom: 2rem;
 }
 
 /* ----------------------------- */
 /* Estilo de titulos secundarios */
 h3 {
-  font-family: "Space Grotesk", sans-serif;
-  font-size: 2.2rem;
-  font-weight: 500;
-  color: #F1F3F5;
-  margin-top: 3rem;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 2.2rem;
+    font-weight: 500;
+    color: #F1F3F5;
+    margin-top: 3rem;
 }
 
 .styleFooter {
-  font-family: "Figtree", sans-serif;
-  font-size: 1.5rem;
-  font-weight: 400;
-  background-color: #101216;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 20px;
-  padding: 3rem;
+    font-family: "Figtree", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 400;
+    background-color: #101216;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 3rem;
 }
 
 .articleFooter {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: flex-start;
-  white-space: nowrap;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    white-space: nowrap;
 }
+
 .articleFooter a {
-  transition: color 0.3s ease, opacity 0.3s ease;
+    transition: color 0.3s ease, opacity 0.3s ease;
 }
+
 .articleFooter a:hover {
-  text-decoration: underline;
-  color: #3B82F6;
+    text-decoration: underline;
+    color: #3B82F6;
 }
+
 .articleFooter a:focus-visible {
-  outline: 1px solid #3B82F6;
-  outline-offset: 2px;
-  border-radius: 3px;
+    outline: 1px solid #3B82F6;
+    outline-offset: 2px;
+    border-radius: 3px;
 }
+
 .articleFooter a:active {
-  color: #3B82F6;
-  opacity: 0.7;
+    color: #3B82F6;
+    opacity: 0.7;
 }
 
 .mapa {
-  max-width: 100%;
-  height: 200px;
+    max-width: 100%;
+    height: 200px;
 }
 
 header {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-evenly;
-  align-items: flex-start;
-  background-color: #101216;
-  position: sticky;
-  top: 0;
-  z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    background-color: #101216;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
 
 .logo {
-  max-width: 12rem;
-  padding: 1.25rem;
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
-  align-items: flex-start;
+    max-width: 12rem;
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
 }
 
 .ul {
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
-  align-items: flex-start;
-  gap: 40px;
-  list-style: none;
-  margin: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 40px;
+    list-style: none;
+    margin: 2rem;
 }
+
 .ul li {
-  color: #F1F3F5;
-  font-family: "Figtree", sans-serif;
-  font-size: 1.5rem;
-  font-weight: 400;
+    color: #F1F3F5;
+    font-family: "Figtree", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 400;
 }
+
 .ul li a {
-  color: #F1F3F5;
-  text-decoration: none;
-  transition: color 0.3s ease, opacity 0.3s ease;
+    color: #F1F3F5;
+    text-decoration: none;
+    transition: color 0.3s ease, opacity 0.3s ease;
 }
+
 .ul li a .activo {
-  color: #3B82F6;
-  text-decoration: underline;
-  text-underline-offset: 6px;
+    color: #3B82F6;
+    text-decoration: underline;
+    text-underline-offset: 6px;
 }
+
 .ul li a:hover {
-  text-decoration: underline;
-  color: #3B82F6;
+    text-decoration: underline;
+    color: #3B82F6;
 }
+
 .ul li a:focus-visible {
-  outline: 1px solid #3B82F6;
-  outline-offset: 2px;
-  border-radius: 3px;
+    outline: 1px solid #3B82F6;
+    outline-offset: 2px;
+    border-radius: 3px;
 }
+
 .ul li a:active {
-  color: #3B82F6;
-  opacity: 0.7;
+    color: #3B82F6;
+    opacity: 0.7;
 }
 
 .navbar-toggler-icon {
-  filter: invert(43%) sepia(87%) saturate(1800%) hue-rotate(202deg) brightness(100%) contrast(95%);
+    filter: invert(43%) sepia(87%) saturate(1800%) hue-rotate(202deg) brightness(100%) contrast(95%);
 }
 
 .menuHamb {
-  margin: 1.25rem;
+    margin: 1.25rem;
 }
 
 .fotoMain {
-  display: flex;
-  flex-direction: column;
-  display: flex;
-  flex-direction: column;
-  object-fit: cover;
-  max-width: 100%;
-  height: 500px;
+    display: flex;
+    flex-direction: column;
+    display: flex;
+    flex-direction: column;
+    object-fit: cover;
+    max-width: 100%;
+    height: 500px;
 }
 
 .claseInfo {
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
-  margin-top: 5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    margin-top: 5rem;
 }
 
 .textInfo {
-  font-family: "Space Grotesk", sans-serif;
-  font-size: 3rem;
-  color: #2563EB;
-  padding-bottom: 2rem;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 3rem;
+    color: #2563EB;
+    padding-bottom: 2rem;
 }
 
 .sectionMain {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-evenly;
-  gap: 20px;
-  padding: 5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    gap: 20px;
+    padding: 5rem;
 }
 
 .articleMain {
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
-  gap: 10px;
-  gap: 10px;
-  max-width: 600px;
-  height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 10px;
+    gap: 10px;
+    max-width: 600px;
+    height: 500px;
 }
 
 .imgHabilidades {
-  max-width: 100%;
-  display: flex;
-  flex-direction: row;
-  align-items: stretch;
+    max-width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
 }
 
 .tituloHabilidades div {
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
-  margin-top: 2rem;
-  font-family: "Space Grotesk", sans-serif;
-  font-size: 2rem;
-  font-weight: 600;
-  color: #2563EB;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 2rem;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 2rem;
+    font-weight: 600;
+    color: #2563EB;
 }
+
 .tituloHabilidades h2 {
-  text-align: center;
-  margin-top: 1rem;
-  font-family: "Space Grotesk", sans-serif;
-  font-size: 3.4rem;
-  font-weight: 600;
-  color: #F1F3F5;
+    text-align: center;
+    margin-top: 1rem;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 3.4rem;
+    font-weight: 600;
+    color: #F1F3F5;
 }
+
 .tituloHabilidades h2::after {
-  content: "";
-  display: block;
-  width: 10rem;
-  height: 3px;
-  background-color: #2563EB;
-  margin: 0.8rem auto;
-  border-radius: 2rem;
+    content: "";
+    display: block;
+    width: 10rem;
+    height: 3px;
+    background-color: #2563EB;
+    margin: 0.8rem auto;
+    border-radius: 2rem;
 }
+
 .tituloHabilidades p {
-  margin-top: 2rem;
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
-  font-family: "Figtree", sans-serif;
-  font-weight: 400;
-  font-size: 1.8rem;
-  line-height: 1.8rem;
-  color: #a5a4a4;
-  margin: 2rem;
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    font-family: "Figtree", sans-serif;
+    font-weight: 400;
+    font-size: 1.8rem;
+    line-height: 1.8rem;
+    color: #a5a4a4;
+    margin: 2rem;
+}
+
+.sectionMainSM {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 2rem;
+    margin: 2rem;
+}
+
+.boxTitulo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.boxTitulo div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 2rem;
+    font-weight: 600px;
+    color: #2563EB;
+    margin-top: 2rem;
+}
+
+.boxTitulo h1 {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 3.4rem;
+    font-weight: 600;
+    margin-top: 1.25rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.boxTitulo h1::after {
+    content: "";
+    display: block;
+    width: 100px;
+    height: 3px;
+    background-color: #2563EB;
+    margin: 0.8rem auto;
+    border-radius: 2rem;
+}
+
+.boxTitulo h1::before {
+    content: "";
+    display: block;
+    width: 100px;
+    height: 3px;
+    background-color: #2563EB;
+    margin: 0.8rem auto;
+    border-radius: 2rem;
+}
+
+.boxTitulo p {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 1rem;
+    text-align: justify;
+    max-width: 50rem;
+    font-family: "Figtree", sans-serif;
+    font-weight: 400;
+    color: #a5a4a4;
+    text-align: center;
+    line-height: 1.6;
+}
+
+.grillaHabilidades {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(4, 1fr);
+    grid-template-areas: "historia" "formacion" "intereses" "experiencia";
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    gap: 20px;
+}
+
+/* ---------------------------------------------- */
+/* Declaracion del origen del grid area */
+.row1 {
+    grid-area: historia;
+}
+
+.col1 {
+    grid-area: formacion;
+}
+
+.col2 {
+    grid-area: intereses;
+}
+
+.col3 {
+    grid-area: experiencia;
+}
+
+/* ------------------------------------ */
+.articleHabilidadesSM {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 2rem;
+    border-radius: 15px;
+    background-color: #101216;
+}
+
+.articleHabilidadesSM p {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 2rem;
+    border-radius: 15px;
+    background-color: #101216;
+    font-family: "Figtree", sans-serif;
+    font-weight: 400;
+    font-size: 1.7rem;
+    line-height: 1.8rem;
+    color: #a5a4a4;
+    padding: 0;
 }
 
 .boton {
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
-  max-width: 12rem;
-  border-radius: 6px;
-  font-family: "Figtree", sans-serif;
-  font-size: 1.5rem;
-  padding: 1rem;
-  margin-top: 1rem;
-  text-decoration: none;
-  white-space: nowrap;
-  background-color: #3B82F6;
-  color: #101216;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    max-width: 12rem;
+    border-radius: 6px;
+    font-family: "Figtree", sans-serif;
+    font-size: 1.5rem;
+    padding: 1rem;
+    margin-top: 1rem;
+    text-decoration: none;
+    white-space: nowrap;
+    background-color: #3B82F6;
+    color: #101216;
 }
 
 .boton:hover {
-  background-color: #424246;
-  color: #F1F3F5;
-  transition: background-color 0.3s ease, color 0.3s ease, opacity 0.3s ease;
+    background-color: #424246;
+    color: #F1F3F5;
+    transition: background-color 0.3s ease, color 0.3s ease, opacity 0.3s ease;
 }
 
 .sectionHabilidades {
-  display: grid;
-  grid-template-columns: 1fr;
-  grid-template-rows: 3fr;
-  grid-template-areas: "imgHt" "imgHi" "imgHd";
-  justify-content: space-between;
-  align-items: center;
-  text-align: center;
-  padding: 2rem;
-  margin: 5rem;
-  gap: 30px;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 3fr;
+    grid-template-areas: "imgHt" "imgHi" "imgHd";
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+    margin: 5rem;
+    gap: 30px;
 }
 
 .imgHt {
-  grid-area: imgHt;
+    grid-area: imgHt;
 }
 
 .imgHi {
-  grid-area: imgHi;
+    grid-area: imgHi;
 }
 
 .imgHd {
-  grid-area: imgHd;
+    grid-area: imgHd;
 }
 
 .articleHabilidades {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  border: 1px solid #3B82F6;
-  padding: 2rem;
-  border-radius: 15px;
-  background-color: #101216;
-  box-sizing: border-box;
-  object-fit: contain;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border: 1px solid #3B82F6;
+    padding: 2rem;
+    border-radius: 15px;
+    background-color: #101216;
+    box-sizing: border-box;
+    object-fit: contain;
 }
 
 /*# sourceMappingURL=style.css.map */

@@ -1,2 +1,65 @@
 @use "../utilities/variables" as *;
 @use "../utilities/mixins" as *;
+
+.mainContacto {
+    @include flex(column, flex-start, null, null);
+}
+
+.imgContac {
+    font-size: 1.5rem;
+    font-weight: 200px;
+}
+
+.label {
+    font-family: $fuenteTexto;
+    font-weight: 400;
+    font-size: 1.7rem;
+    line-height: 1.8rem;
+    color: $colorSexto;
+}
+
+.center {
+    @include flex(column, center, null, null);
+}
+
+.tituloForm {
+    @include flex(column, center, null, null);
+    margin-bottom: 2rem;
+    font-family: $fuenteTitulo;
+    font-size: 3.4rem;
+    font-weight: 600;
+    color: $colorSegundo;
+}
+
+
+.tituloHabilidadesContac {
+    p::after {
+        content: "";
+        display: block;
+        width: 10rem;
+        height: 3px;
+        background-color: #2563EB;
+        margin: 0.8rem 0;
+        border-radius: 2rem;
+        margin-top: 2rem;
+    }
+}
+
+.articleMainContac {
+    padding: 2rem;
+    max-width: 100%;
+}
+
+.articleHabilidadesContac {
+    @include flex(column, center, null, null);
+    border: 1px solid $colorSegundo;
+    padding: 2rem;
+    border-radius: 15px;
+    background-color: $colorPrimero;
+    object-fit: cover;
+    min-height: 100%;
+}
+
+form {
+    margin-top: 2rem;
+}
