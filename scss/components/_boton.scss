@@ -1,0 +1,23 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+.boton {
+    @include flex(row, center, null, null);
+    max-width: 12rem;
+    border-radius: 6px;
+    font-family: $fuenteTexto;
+    font-size: 1.5rem;
+    padding: 1rem;
+    margin-top: 1rem;
+    text-decoration: none;
+    white-space: nowrap;
+    background-color: $colorSegundo;
+    color: $colorPrimero;
+}
+
+
+.boton:hover {
+    background-color: $colorQuinto;
+    color: $colorTercero;
+    transition: background-color 0.3s ease, color 0.3s ease, opacity 0.3s ease;
+}

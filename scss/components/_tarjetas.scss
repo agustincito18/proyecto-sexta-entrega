@@ -1,0 +1,41 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+.sectionHabilidades {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 3fr;
+    grid-template-areas:
+        "imgHt"
+        "imgHi"
+        "imgHd";
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+    margin: 5rem;
+    gap: 30px;
+}
+
+.imgHt {
+    grid-area: imgHt;
+
+}
+
+.imgHi {
+    grid-area: imgHi;
+}
+
+.imgHd {
+    grid-area: imgHd;
+}
+
+.articleHabilidades {
+    @include flex(column, center, null, null);
+    border: 1px solid $colorSegundo;
+    padding: 2rem;
+    border-radius: 15px;
+    background-color: $colorPrimero;
+    box-sizing: border-box;
+    object-fit: contain;
+}

@@ -1,4 +1,5 @@
-@use "../utilities/variables" as*;
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
 
 //Tamaño estandar HTML 
 html {
@@ -13,15 +14,12 @@ body {
         linear-gradient(rgba(0, 0, 0, 0.35),
             rgba(0, 0, 0, 0.55)),
         url("../assets/background-img.jpg");
-    display: flex;
-    flex-direction: column;
+    @include flex(column, null, null, null);
     background-size: cover;
     background-attachment: fixed;
     min-height: 100vh;
 
 }
-
-// 
 
 // Estilo de main
 main {
@@ -29,4 +27,40 @@ main {
     width: 100%;
 }
 
+img {
+    max-width: 100%;
+    object-fit: cover;
+}
+
 // ---------------
+
+// Parrafos
+p {
+    font-family: $fuenteTexto;
+    font-weight: 400;
+    font-size: 1.7rem;
+    line-height: 1.8rem;
+    color: #F1F3F5;
+    text-align: left;
+}
+
+// Titulos
+
+h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 5rem;
+    color: #F1F3F5;
+    padding-bottom: 2rem;
+}
+
+/* ----------------------------- */
+/* Estilo de titulos secundarios */
+
+h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 2.2rem;
+    font-weight: 500;
+    color: #F1F3F5;
+    margin-top: 3rem;
+}

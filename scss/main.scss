@@ -1,3 +1,5 @@
+@use "base/reseteo";
+@use "base/fuentes";
 //Primero se llaman a las utilities
 @use "utilities/extends";
 @use "utilities/mixins";
@@ -5,8 +7,8 @@
 
 
 @use "base/base";
-@use "base/fuentes";
-@use "base/reseteo";
+
+
 
 @use "layout/footer";
 @use "layout/header";

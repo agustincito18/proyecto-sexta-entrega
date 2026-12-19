@@ -1,0 +1,100 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// Estilos sobre-mi.html
+.sectionMainSM {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 2rem;
+    margin: 2rem;
+
+
+}
+
+.boxTitulo {
+    @include flex(column, center, center, null);
+
+    div {
+        @include flex(column, center, center, null);
+        font-family: $fuenteTitulo;
+        font-size: 2rem;
+        font-weight: 600px;
+        color: $colorCuarto;
+        margin-top: 2rem;
+    }
+
+    h1 {
+        font-family: $fuenteTitulo;
+        font-size: 3.4rem;
+        font-weight: 600;
+        margin-top: 1.25rem;
+        @include flex(row, center, center, 30px);
+    }
+
+    h1::after {
+        content: "";
+        display: block;
+        width: 100px;
+        height: 3px;
+        background-color: $colorCuarto;
+        margin: 0.8rem auto;
+        border-radius: 2rem;
+    }
+
+    h1::before {
+        content: "";
+        display: block;
+        width: 100px;
+        height: 3px;
+        background-color: $colorCuarto;
+        margin: 0.8rem auto;
+        border-radius: 2rem;
+    }
+
+    // Estilo al p del titulo 
+
+    p {
+        @include flex(column, center, center, null);
+        margin: 1rem;
+        text-align: justify;
+        max-width: 50rem;
+        font-family: $fuenteTexto;
+        font-weight: 400;
+        color: $colorSexto;
+        text-align: center;
+        line-height: 1.6;
+    }
+}
+
+// Aplicacion de GRID a la seccion de habilidades 
+.grillaHabilidades {
+    @include grid(1fr, repeat(4, 1fr), "historia" "formacion" "intereses" "experiencia", 20px);
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    gap: 20px;
+}
+
+/* ---------------------------------------------- */
+
+/* Declaracion del origen del grid area */
+.row1 {
+    grid-area: historia;
+
+}
+
+.col1 {
+    grid-area: formacion;
+}
+
+.col2 {
+    grid-area: intereses;
+}
+
+.col3 {
+    grid-area: experiencia;
+}
+
+/* ------------------------------------ */

@@ -1,0 +1,43 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+.styleFooter {
+    font-family: $fuenteTexto;
+    font-size: 1.5rem;
+    font-weight: 400;
+    background-color: $colorPrimero;
+    @include flex(column, space-between, flex-start, 20px);
+    padding: 3rem;
+
+}
+
+.articleFooter {
+    @include flex(column, center, flex-start, null);
+    white-space: nowrap;
+
+    a {
+        transition: color 0.3s ease, opacity 0.3s ease;
+
+
+        &:hover {
+            text-decoration: underline;
+            color: $colorSegundo;
+        }
+
+        &:focus-visible {
+            outline: 1px solid $colorSegundo;
+            outline-offset: 2px;
+            border-radius: 3px;
+        }
+
+        &:active {
+            color: $colorSegundo;
+            opacity: 0.7;
+        }
+    }
+}
+
+.mapa {
+    max-width: 100%;
+    height: 200px;
+}
