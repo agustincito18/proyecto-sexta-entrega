@@ -40,17 +40,17 @@ p {
     font-weight: 400;
     font-size: 1.7rem;
     line-height: 1.8rem;
-    color: #F1F3F5;
+    color: $colorTercero;
     text-align: left;
 }
 
 // Titulos
 
 h1 {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: $fuenteTitulo;
     font-weight: 700;
     font-size: 5rem;
-    color: #F1F3F5;
+    color: $colorTercero;
     padding-bottom: 2rem;
 }
 
@@ -58,9 +58,17 @@ h1 {
 /* Estilo de titulos secundarios */
 
 h3 {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: $fuenteTitulo;
     font-size: 2.2rem;
     font-weight: 500;
-    color: #F1F3F5;
+    color: $colorTercero;
     margin-top: 3rem;
+}
+
+.fontA {
+    color: $colorTercero;
+    font-family: $fuenteTexto;
+    font-size: 1.7rem;
+    font-weight: 500;
+    padding: 1rem;
 }

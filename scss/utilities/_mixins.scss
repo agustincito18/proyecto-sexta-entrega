@@ -16,9 +16,16 @@
     gap: $gap;
 }
 
-// MediaQuerys
+// MediaQuerys escritorio
 @mixin escritorio {
     @media (min-width:1024px) {
+        @content;
+    }
+}
+
+// MediaQuerys Tablet
+@mixin tablet {
+    @media (min-width:768px) {
         @content;
     }
 }

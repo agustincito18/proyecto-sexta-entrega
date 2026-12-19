@@ -12,13 +12,15 @@
 
 // Layouts
 
-@use "layout/footer";
 @use "layout/header";
 @use "layout/main";
+@use "layout/footer";
 @use "layout/contacto";
-@use "layout/sobre-mi";
 @use "layout/proyectos";
 @use "layout/servicios";
+@use "layout/sobre-mi";
+
+
 
 // Components
 

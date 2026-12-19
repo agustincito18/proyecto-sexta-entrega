@@ -27,7 +27,6 @@
 
 .articleMain {
     @include flex(column, flex-start, null, 10px);
-    gap: 10px;
     max-width: 600px;
     height: 500px;
 }
@@ -96,6 +95,68 @@
     grid-area: experiencia;
 }
 
+
+@include tablet {
+    .grillaHabilidades {
+        @include grid(repeat(2, 1fr), repeat(3, 1fr), "historia historia" "formacion intereses" "experiencia . ", null);
+    }
+
+    header {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    ul {
+        flex-direction: row;
+    }
+
+    .sectionMain {
+        flex-direction: column;
+        justify-content: space-evenly;
+    }
+
+    .sectionHabilidades {
+        @include grid(repeat(2, 1fr), repeat(2, 1fr), "imgHt imgHi" "imgHd . ", 30px);
+        justify-content: space-between;
+        align-items: center;
+        text-align: center;
+        padding: 2rem;
+        margin: 5rem;
+    }
+
+    .styleFooter {
+        flex-direction: column;
+        max-width: 100%;
+        margin: 0;
+    }
+
+    .articleFooter {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .articleMainContac {
+        padding: 2rem;
+        max-width: 100%;
+    }
+
+    .grillaProyectos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .bloqueServicios {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .imagenServicios,
+    .contenidoServicios {
+        width: 50%;
+    }
+
+}
+
+
 @include escritorio {
 
     .grillaHabilidades {
@@ -117,4 +178,19 @@
         width: 600px;
         height: 500px;
     }
+
+    .sectionHabilidades {
+        @include grid(repeat(3, 1fr), 1fr, "imgHt imgHi imgHd", 30px);
+        justify-content: space-between;
+        align-items: center;
+        text-align: center;
+        padding: 2rem;
+        margin: 5rem;
+
+    }
+}
+
+img {
+    max-width: 100%;
+    object-fit: cover;
 }

@@ -38,12 +38,6 @@ header {
             text-decoration: none;
             transition: color 0.3s ease, opacity 0.3s ease;
 
-            .activo {
-                color: $colorSegundo;
-                text-decoration: underline;
-                text-underline-offset: 6px;
-            }
-
 
             &:hover {
                 text-decoration: underline;
@@ -51,7 +45,11 @@ header {
 
             }
 
-
+            .activo {
+                color: $colorSegundo;
+                text-decoration: underline;
+                text-underline-offset: 6px;
+            }
 
             &:focus-visible {
                 outline: 1px solid $colorSegundo;
