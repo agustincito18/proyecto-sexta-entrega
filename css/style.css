@@ -1,4 +1,5 @@
 @import url("https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
 /* Inicializar margenes del html */
 * {
   margin: 0;
@@ -94,31 +95,37 @@ header {
   list-style: none;
   margin: 2rem;
 }
+
 .ul li {
   color: #F1F3F5;
   font-family: "Figtree", sans-serif;
   font-size: 1.5rem;
   font-weight: 400;
 }
+
 .ul li a {
   color: #F1F3F5;
   text-decoration: none;
   transition: color 0.3s ease, opacity 0.3s ease;
 }
+
 .ul li a:hover {
   text-decoration: underline;
   color: #3B82F6;
 }
+
 .ul li a .activo {
   color: #3B82F6;
   text-decoration: underline;
   text-underline-offset: 6px;
 }
+
 .ul li a:focus-visible {
   outline: 1px solid #3B82F6;
   outline-offset: 2px;
   border-radius: 3px;
 }
+
 .ul li a:active {
   color: #3B82F6;
   opacity: 0.7;
@@ -188,6 +195,7 @@ header {
   font-weight: 600;
   color: #2563EB;
 }
+
 .tituloHabilidades h2 {
   text-align: center;
   margin-top: 1rem;
@@ -196,6 +204,7 @@ header {
   font-weight: 600;
   color: #F1F3F5;
 }
+
 .tituloHabilidades h2::after {
   content: "";
   display: block;
@@ -205,6 +214,7 @@ header {
   margin: 0.8rem auto;
   border-radius: 2rem;
 }
+
 .tituloHabilidades p {
   margin-top: 2rem;
   display: flex;
@@ -241,17 +251,21 @@ header {
     grid-template-rows: repeat(3, 1fr);
     grid-template-areas: "historia historia" "formacion intereses" "experiencia . ";
   }
+
   header {
     flex-direction: row;
     align-items: center;
   }
+
   ul {
     flex-direction: row;
   }
+
   .sectionMain {
     flex-direction: column;
     justify-content: space-evenly;
   }
+
   .sectionHabilidades {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -264,31 +278,38 @@ header {
     padding: 2rem;
     margin: 5rem;
   }
+
   .styleFooter {
     flex-direction: column;
     max-width: 100%;
     margin: 0;
   }
+
   .articleFooter {
     flex-direction: column;
     align-items: flex-start;
   }
+
   .articleMainContac {
     padding: 2rem;
     max-width: 100%;
   }
+
   .grillaProyectos {
     grid-template-columns: repeat(2, 1fr);
   }
+
   .bloqueServicios {
     flex-direction: row;
     align-items: center;
   }
+
   .imagenServicios,
   .contenidoServicios {
     width: 50%;
   }
 }
+
 @media (min-width: 1024px) {
   .grillaHabilidades {
     display: grid;
@@ -300,16 +321,19 @@ header {
     align-items: center;
     padding: 2rem;
   }
+
   .sectionMain {
     flex-direction: row;
     justify-content: space-evenly;
   }
+
   .fotoMain {
     flex-direction: row;
     justify-content: center;
     width: 600px;
     height: 500px;
   }
+
   .sectionHabilidades {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -323,6 +347,7 @@ header {
     margin: 5rem;
   }
 }
+
 img {
   max-width: 100%;
   object-fit: cover;
@@ -348,18 +373,22 @@ img {
   align-items: flex-start;
   white-space: nowrap;
 }
+
 .articleFooter a {
   transition: color 0.3s ease, opacity 0.3s ease;
 }
+
 .articleFooter a:hover {
   text-decoration: underline;
   color: #3B82F6;
 }
+
 .articleFooter a:focus-visible {
   outline: 1px solid #3B82F6;
   outline-offset: 2px;
   border-radius: 3px;
 }
+
 .articleFooter a:active {
   color: #3B82F6;
   opacity: 0.7;
@@ -450,10 +479,12 @@ form {
   max-width: 800px;
   text-align: center;
 }
+
 .introProyectos h1 {
   color: #3B82F6;
   text-align: center;
 }
+
 .introProyectos h1::after {
   content: "";
   display: block;
@@ -463,6 +494,7 @@ form {
   margin: 0.8rem auto;
   border-radius: 2rem;
 }
+
 .introProyectos p {
   color: #a5a4a4;
   text-align: center;
@@ -483,6 +515,7 @@ form {
   gap: 1rem;
   flex-wrap: wrap;
 }
+
 .tecnologiasProyecto span {
   padding: 0.6rem 1rem;
   border: 1px solid #3B82F6;
@@ -491,6 +524,7 @@ form {
   font-family: "Figtree", sans-serif;
   font-size: 1.3rem;
 }
+
 .tecnologiasProyecto a {
   color: #F1F3F5;
   text-decoration: none;
@@ -501,11 +535,13 @@ form {
   flex-direction: column;
   gap: 2rem;
 }
+
 .contenidoServicios h2 {
   font-family: "Space Grotesk", sans-serif;
   font-size: 2.8rem;
   color: #2563EB;
 }
+
 .contenidoServicios::after {
   content: "";
   display: block;
@@ -516,6 +552,7 @@ form {
   border-radius: 2rem;
   margin-top: 2rem;
 }
+
 .contenidoServicios p,
 .contenidoServicios li {
   font-family: "Figtree", sans-serif;
@@ -523,6 +560,7 @@ form {
   line-height: 1.6;
   color: #a5a4a4;
 }
+
 .contenidoServicios ul {
   display: flex;
   flex-direction: column;
@@ -541,6 +579,7 @@ form {
   font-size: 1.5rem;
   transition: background-color 0.3s ease, color 0.3s ease;
 }
+
 .botonServicios:hover {
   background-color: #424246;
   color: #F1F3F5;
@@ -553,6 +592,7 @@ form {
   align-items: center;
   padding: 2rem;
 }
+
 .mainServicios h1 {
   color: #3B82F6;
   text-decoration: underline 4px;
@@ -599,6 +639,7 @@ form {
   justify-content: center;
   align-items: center;
 }
+
 .boxTitulo div {
   display: flex;
   flex-direction: column;
@@ -610,6 +651,7 @@ form {
   color: #2563EB;
   margin-top: 2rem;
 }
+
 .boxTitulo h1 {
   font-family: "Space Grotesk", sans-serif;
   font-size: 3.4rem;
@@ -621,6 +663,7 @@ form {
   align-items: center;
   gap: 30px;
 }
+
 .boxTitulo h1::after {
   content: "";
   display: block;
@@ -630,6 +673,7 @@ form {
   margin: 0.8rem auto;
   border-radius: 2rem;
 }
+
 .boxTitulo h1::before {
   content: "";
   display: block;
@@ -639,6 +683,7 @@ form {
   margin: 0.8rem auto;
   border-radius: 2rem;
 }
+
 .boxTitulo p {
   display: flex;
   flex-direction: column;
@@ -694,6 +739,7 @@ form {
   border-radius: 15px;
   background-color: #101216;
 }
+
 .articleHabilidadesSM p {
   display: flex;
   flex-direction: column;
@@ -756,6 +802,7 @@ form {
   padding: 1rem;
   overflow: hidden;
 }
+
 .cardImagenServicios img {
   display: block;
   width: 100%;
@@ -767,6 +814,7 @@ form {
 .imagenServicios {
   width: 100%;
 }
+
 .imagenServicios img {
   width: 100%;
   border-radius: 15px;
@@ -796,11 +844,13 @@ form {
   gap: 1.5rem;
   padding: 2rem;
 }
+
 .contenidoProyecto h2 {
   font-family: "Space Grotesk", sans-serif;
   font-size: 2.4rem;
   color: #F1F3F5;
 }
+
 .contenidoProyecto p {
   color: #a5a4a4;
   line-height: 1.6;
