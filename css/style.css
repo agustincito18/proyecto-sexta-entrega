@@ -1,5 +1,4 @@
 @import url("https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap");
-
 /* Inicializar margenes del html */
 * {
   margin: 0;
@@ -24,11 +23,6 @@ body {
 main {
   flex: 1;
   width: 100%;
-}
-
-img {
-  max-width: 100%;
-  object-fit: cover;
 }
 
 p {
@@ -58,14 +52,6 @@ h3 {
   margin-top: 3rem;
 }
 
-.fontA {
-  color: #F1F3F5;
-  font-family: "Figtree", sans-serif;
-  font-size: 1.7rem;
-  font-weight: 500;
-  padding: 1rem;
-}
-
 header {
   display: flex;
   flex-direction: column;
@@ -86,6 +72,19 @@ header {
   align-items: flex-start;
 }
 
+img {
+  max-width: 100%;
+  object-fit: cover;
+}
+
+.fotoMain {
+  display: flex;
+  flex-direction: column;
+  object-fit: cover;
+  max-width: 100%;
+  height: 500px;
+}
+
 .ul {
   display: flex;
   flex-direction: column;
@@ -95,37 +94,31 @@ header {
   list-style: none;
   margin: 2rem;
 }
-
 .ul li {
   color: #F1F3F5;
   font-family: "Figtree", sans-serif;
   font-size: 1.5rem;
   font-weight: 400;
 }
-
 .ul li a {
   color: #F1F3F5;
   text-decoration: none;
   transition: color 0.3s ease, opacity 0.3s ease;
 }
-
 .ul li a:hover {
   text-decoration: underline;
   color: #3B82F6;
 }
-
-.ul li a .activo {
+.ul li a.activo {
   color: #3B82F6;
   text-decoration: underline;
   text-underline-offset: 6px;
 }
-
 .ul li a:focus-visible {
   outline: 1px solid #3B82F6;
   outline-offset: 2px;
   border-radius: 3px;
 }
-
 .ul li a:active {
   color: #3B82F6;
   opacity: 0.7;
@@ -137,14 +130,6 @@ header {
 
 .menuHamb {
   margin: 1.25rem;
-}
-
-.fotoMain {
-  display: flex;
-  flex-direction: column;
-  object-fit: cover;
-  max-width: 100%;
-  height: 500px;
 }
 
 .claseInfo {
@@ -195,7 +180,6 @@ header {
   font-weight: 600;
   color: #2563EB;
 }
-
 .tituloHabilidades h2 {
   text-align: center;
   margin-top: 1rem;
@@ -204,7 +188,6 @@ header {
   font-weight: 600;
   color: #F1F3F5;
 }
-
 .tituloHabilidades h2::after {
   content: "";
   display: block;
@@ -214,7 +197,6 @@ header {
   margin: 0.8rem auto;
   border-radius: 2rem;
 }
-
 .tituloHabilidades p {
   margin-top: 2rem;
   display: flex;
@@ -226,6 +208,167 @@ header {
   line-height: 1.8rem;
   color: #a5a4a4;
   margin: 2rem;
+}
+
+.sectionHabilidades {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 3fr;
+  grid-template-areas: "imgHt" "imgHi" "imgHd";
+  gap: 30px;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  padding: 2rem;
+  margin: 5rem;
+}
+
+.imgHt {
+  grid-area: imgHt;
+}
+
+.imgHi {
+  grid-area: imgHi;
+}
+
+.imgHd {
+  grid-area: imgHd;
+}
+
+.fontA {
+  color: #F1F3F5;
+  font-family: "Figtree", sans-serif;
+  font-size: 1.7rem;
+  font-weight: 500;
+  padding: 1rem;
+}
+
+.styleFooter {
+  font-family: "Figtree", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  background-color: #101216;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 3rem;
+  width: 100%;
+}
+
+.redesFooter {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  white-space: nowrap;
+}
+.redesFooter div {
+  max-width: 15rem;
+}
+.redesFooter a {
+  transition: color 0.3s ease, opacity 0.3s ease;
+}
+.redesFooter a:hover {
+  text-decoration: underline;
+  color: #3B82F6;
+}
+.redesFooter a:focus-visible {
+  outline: 1px solid #3B82F6;
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+.redesFooter a:active {
+  color: #3B82F6;
+  opacity: 0.7;
+}
+
+.redesContacto .logo,
+.redesFooter .logo {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+}
+
+.mapa {
+  width: 100%;
+  max-width: 600px;
+  height: 450px;
+  display: block;
+}
+
+.sectionMainSM {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 2rem;
+  margin: 2rem;
+}
+
+.boxTitulo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.boxTitulo div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 2rem;
+  font-weight: 600px;
+  color: #2563EB;
+}
+.boxTitulo h1 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 3.4rem;
+  font-weight: 600;
+  margin-top: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+.boxTitulo h1::after {
+  content: "";
+  display: block;
+  width: 100px;
+  height: 3px;
+  background-color: #2563EB;
+  margin: 0.8rem auto;
+  border-radius: 2rem;
+}
+.boxTitulo p {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 1rem;
+  text-align: justify;
+  max-width: 50rem;
+  font-family: "Figtree", sans-serif;
+  font-weight: 400;
+  color: #a5a4a4;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.grillaHabilidades {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: repeat(4, 1fr);
+  grid-template-areas: "historia" "formacion" "intereses" "experiencia";
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
 }
 
 .row1 {
@@ -244,159 +387,33 @@ header {
   grid-area: experiencia;
 }
 
-@media (min-width: 768px) {
-  .grillaHabilidades {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    grid-template-rows: repeat(3, 1fr);
-    grid-template-areas: "historia historia" "formacion intereses" "experiencia . ";
-  }
-
-  header {
-    flex-direction: row;
-    align-items: center;
-  }
-
-  ul {
-    flex-direction: row;
-  }
-
-  .sectionMain {
-    flex-direction: column;
-    justify-content: space-evenly;
-  }
-
-  .sectionHabilidades {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    grid-template-rows: repeat(2, 1fr);
-    grid-template-areas: "imgHt imgHi" "imgHd . ";
-    gap: 30px;
-    justify-content: space-between;
-    align-items: center;
-    text-align: center;
-    padding: 2rem;
-    margin: 5rem;
-  }
-
-  .styleFooter {
-    flex-direction: column;
-    max-width: 100%;
-    margin: 0;
-  }
-
-  .articleFooter {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .articleMainContac {
-    padding: 2rem;
-    max-width: 100%;
-  }
-
-  .grillaProyectos {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .bloqueServicios {
-    flex-direction: row;
-    align-items: center;
-  }
-
-  .imagenServicios,
-  .contenidoServicios {
-    width: 50%;
-  }
-}
-
-@media (min-width: 1024px) {
-  .grillaHabilidades {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    grid-template-rows: repeat(2, 1fr);
-    grid-template-areas: "historia historia historia" "formacion intereses experiencia";
-    gap: 20px;
-    justify-content: center;
-    align-items: center;
-    padding: 2rem;
-  }
-
-  .sectionMain {
-    flex-direction: row;
-    justify-content: space-evenly;
-  }
-
-  .fotoMain {
-    flex-direction: row;
-    justify-content: center;
-    width: 600px;
-    height: 500px;
-  }
-
-  .sectionHabilidades {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    grid-template-rows: 1fr;
-    grid-template-areas: "imgHt imgHi imgHd";
-    gap: 30px;
-    justify-content: space-between;
-    align-items: center;
-    text-align: center;
-    padding: 2rem;
-    margin: 5rem;
-  }
-}
-
-img {
-  max-width: 100%;
-  object-fit: cover;
-}
-
-.styleFooter {
-  font-family: "Figtree", sans-serif;
-  font-size: 1.5rem;
-  font-weight: 400;
+/* ------------------------------------ */
+.articleHabilidadesSM {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: 2rem;
+  border-radius: 15px;
   background-color: #101216;
+}
+.articleHabilidadesSM p {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
   align-items: flex-start;
-  gap: 20px;
-  padding: 3rem;
+  font-family: "Figtree", sans-serif;
+  font-weight: 400;
+  font-size: 1.7rem;
+  line-height: 1.8rem;
+  color: #a5a4a4;
+  padding: 0;
 }
 
-.articleFooter {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: flex-start;
-  white-space: nowrap;
-}
-
-.articleFooter a {
-  transition: color 0.3s ease, opacity 0.3s ease;
-}
-
-.articleFooter a:hover {
-  text-decoration: underline;
-  color: #3B82F6;
-}
-
-.articleFooter a:focus-visible {
-  outline: 1px solid #3B82F6;
-  outline-offset: 2px;
-  border-radius: 3px;
-}
-
-.articleFooter a:active {
-  color: #3B82F6;
-  opacity: 0.7;
-}
-
-.mapa {
-  max-width: 100%;
-  height: 200px;
+.tituloHistoria {
+  color: #2563EB;
+  line-height: 1.6;
+  font-weight: 400;
 }
 
 .mainContacto {
@@ -418,6 +435,22 @@ img {
   color: #a5a4a4;
 }
 
+.redesContacto {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2rem;
+  margin-top: 2rem;
+  white-space: nowrap;
+}
+.redesContacto .logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
 .center {
   display: flex;
   flex-direction: column;
@@ -426,7 +459,7 @@ img {
 
 .tituloForm {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   justify-content: center;
   margin-bottom: 2rem;
   font-family: "Space Grotesk", sans-serif;
@@ -467,67 +500,14 @@ form {
   margin-top: 2rem;
 }
 
-.mainProyectos {
+.bloqueServicios {
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 3rem;
-  padding: 3rem 2rem;
-}
-
-.introProyectos {
-  max-width: 800px;
-  text-align: center;
-}
-
-.introProyectos h1 {
-  color: #3B82F6;
-  text-align: center;
-}
-
-.introProyectos h1::after {
-  content: "";
-  display: block;
-  width: 100px;
-  height: 3px;
-  background-color: #3B82F6;
-  margin: 0.8rem auto;
-  border-radius: 2rem;
-}
-
-.introProyectos p {
-  color: #a5a4a4;
-  text-align: center;
-  line-height: 1.6;
-}
-
-.grillaProyectos {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 3rem;
-  width: 100%;
   max-width: 1100px;
-}
-
-.tecnologiasProyecto {
-  display: flex;
-  flex-direction: row;
-  gap: 1rem;
-  flex-wrap: wrap;
-}
-
-.tecnologiasProyecto span {
-  padding: 0.6rem 1rem;
-  border: 1px solid #3B82F6;
-  border-radius: 20px;
-  color: #F1F3F5;
-  font-family: "Figtree", sans-serif;
-  font-size: 1.3rem;
-}
-
-.tecnologiasProyecto a {
-  color: #F1F3F5;
-  text-decoration: none;
+  margin: 3rem auto;
+  padding: 2rem;
 }
 
 .contenidoServicios {
@@ -535,14 +515,12 @@ form {
   flex-direction: column;
   gap: 2rem;
 }
-
 .contenidoServicios h2 {
   font-family: "Space Grotesk", sans-serif;
   font-size: 2.8rem;
   color: #2563EB;
 }
-
-.contenidoServicios::after {
+.contenidoServicios h2::after {
   content: "";
   display: block;
   width: 10rem;
@@ -552,7 +530,6 @@ form {
   border-radius: 2rem;
   margin-top: 2rem;
 }
-
 .contenidoServicios p,
 .contenidoServicios li {
   font-family: "Figtree", sans-serif;
@@ -560,7 +537,6 @@ form {
   line-height: 1.6;
   color: #a5a4a4;
 }
-
 .contenidoServicios ul {
   display: flex;
   flex-direction: column;
@@ -579,7 +555,6 @@ form {
   font-size: 1.5rem;
   transition: background-color 0.3s ease, color 0.3s ease;
 }
-
 .botonServicios:hover {
   background-color: #424246;
   color: #F1F3F5;
@@ -592,7 +567,6 @@ form {
   align-items: center;
   padding: 2rem;
 }
-
 .mainServicios h1 {
   color: #3B82F6;
   text-decoration: underline 4px;
@@ -624,139 +598,80 @@ form {
   height: 100px;
 }
 
-.sectionMainSM {
+.mainProyectos {
   display: flex;
   flex-direction: column;
-  justify-content: center;
   align-items: center;
-  padding-bottom: 2rem;
-  margin: 2rem;
+  gap: 3rem;
+  padding: 3rem 2rem;
 }
 
-.boxTitulo {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
+.introProyectos {
+  max-width: 800px;
+  text-align: center;
 }
-
-.boxTitulo div {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  font-family: "Space Grotesk", sans-serif;
-  font-size: 2rem;
-  font-weight: 600px;
-  color: #2563EB;
-  margin-top: 2rem;
+.introProyectos h1 {
+  color: #3B82F6;
+  text-align: center;
 }
-
-.boxTitulo h1 {
-  font-family: "Space Grotesk", sans-serif;
-  font-size: 3.4rem;
-  font-weight: 600;
-  margin-top: 1.25rem;
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
-  align-items: center;
-  gap: 30px;
-}
-
-.boxTitulo h1::after {
+.introProyectos h1::after {
   content: "";
   display: block;
   width: 100px;
   height: 3px;
-  background-color: #2563EB;
+  background-color: #3B82F6;
   margin: 0.8rem auto;
   border-radius: 2rem;
 }
-
-.boxTitulo h1::before {
-  content: "";
-  display: block;
-  width: 100px;
-  height: 3px;
-  background-color: #2563EB;
-  margin: 0.8rem auto;
-  border-radius: 2rem;
-}
-
-.boxTitulo p {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  margin: 1rem;
-  text-align: justify;
-  max-width: 50rem;
-  font-family: "Figtree", sans-serif;
-  font-weight: 400;
+.introProyectos p {
   color: #a5a4a4;
   text-align: center;
   line-height: 1.6;
 }
 
-.grillaHabilidades {
+.grillaProyectos {
   display: grid;
   grid-template-columns: 1fr;
-  grid-template-rows: repeat(4, 1fr);
-  grid-template-areas: "historia" "formacion" "intereses" "experiencia";
-  gap: 20px;
-  justify-content: center;
-  align-items: center;
-  padding: 2rem;
-  gap: 20px;
+  gap: 3rem;
+  width: 100%;
+  max-width: 1100px;
 }
 
-/* ---------------------------------------------- */
-/* Declaracion del origen del grid area */
-.row1 {
-  grid-area: historia;
-}
-
-.col1 {
-  grid-area: formacion;
-}
-
-.col2 {
-  grid-area: intereses;
-}
-
-.col3 {
-  grid-area: experiencia;
-}
-
-/* ------------------------------------ */
-.articleHabilidadesSM {
+.contenidoProyecto {
   display: flex;
   flex-direction: column;
-  justify-content: flex-start;
   align-items: flex-start;
+  gap: 1.5rem;
   padding: 2rem;
-  border-radius: 15px;
-  background-color: #101216;
 }
-
-.articleHabilidadesSM p {
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
-  align-items: flex-start;
-  font-family: "Figtree", sans-serif;
-  font-weight: 400;
-  font-size: 1.7rem;
-  line-height: 1.8rem;
+.contenidoProyecto h2 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 2.4rem;
+  color: #F1F3F5;
+}
+.contenidoProyecto p {
   color: #a5a4a4;
-  padding: 0;
+  line-height: 1.6;
 }
 
-.tituloHistoria {
-  color: #2563EB;
-  line-height: 1.6;
-  font-weight: 400;
+.tecnologiasProyecto {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.tecnologiasProyecto span {
+  padding: 0.6rem 1rem;
+  border: 1px solid #3B82F6;
+  border-radius: 20px;
+  color: #F1F3F5;
+  font-family: "Figtree", sans-serif;
+  font-size: 1.3rem;
+}
+
+a {
+  color: #F1F3F5;
+  text-decoration: none;
 }
 
 .boton {
@@ -802,7 +717,6 @@ form {
   padding: 1rem;
   overflow: hidden;
 }
-
 .cardImagenServicios img {
   display: block;
   width: 100%;
@@ -814,7 +728,6 @@ form {
 .imagenServicios {
   width: 100%;
 }
-
 .imagenServicios img {
   width: 100%;
   border-radius: 15px;
@@ -837,23 +750,121 @@ form {
   display: block;
 }
 
-.contenidoProyecto {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 1.5rem;
-  padding: 2rem;
+@media (min-width: 768px) {
+  .grillaHabilidades {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    grid-template-areas: "historia historia" "formacion intereses" "experiencia . ";
+  }
+  header {
+    flex-direction: row;
+    align-items: center;
+  }
+  header ul {
+    flex-direction: row;
+  }
+  .sectionMain {
+    flex-direction: column;
+    justify-content: space-evenly;
+  }
+  .sectionHabilidades {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-template-areas: "imgHt imgHi" "imgHd . ";
+    gap: 30px;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+    margin: 5rem;
+  }
+  .styleFooter {
+    flex-direction: column;
+    max-width: 100%;
+    margin: 0;
+  }
+  .redesFooter {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .mapa {
+    width: 600px;
+    height: 200px;
+  }
+  .articleMainContac {
+    padding: 2rem;
+    max-width: 100%;
+  }
+  .grillaProyectos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .bloqueServicios {
+    flex-direction: row;
+    align-items: center;
+  }
+  .imagenServicios,
+  .contenidoServicios {
+    width: 50%;
+  }
 }
-
-.contenidoProyecto h2 {
-  font-family: "Space Grotesk", sans-serif;
-  font-size: 2.4rem;
-  color: #F1F3F5;
-}
-
-.contenidoProyecto p {
-  color: #a5a4a4;
-  line-height: 1.6;
+@media (min-width: 1024px) {
+  .sectionHabilidades {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 1fr;
+    grid-template-areas: "imgHT imgHi imgHd";
+    gap: 30px;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+    margin: 5rem;
+  }
+  .grillaHabilidades {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-template-areas: "historia historia historia" "formacion intereses experiencia";
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+  }
+  .sectionMain {
+    flex-direction: row;
+    justify-content: space-evenly;
+  }
+  .fotoMain {
+    flex-direction: row;
+    justify-content: center;
+    width: 600px;
+    height: 500px;
+  }
+  .articleMainContac {
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 100%;
+    max-width: 850px;
+  }
+  .styleFooter {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 2rem;
+    padding: 2rem;
+  }
+  .redesFooter {
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+  }
+  .grillaProyectos {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
 
 /*# sourceMappingURL=style.css.map */

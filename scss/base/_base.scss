@@ -27,11 +27,6 @@ main {
     width: 100%;
 }
 
-img {
-    max-width: 100%;
-    object-fit: cover;
-}
-
 // ---------------
 
 // Parrafos
@@ -63,12 +58,4 @@ h3 {
     font-weight: 500;
     color: $colorTercero;
     margin-top: 3rem;
-}
-
-.fontA {
-    color: $colorTercero;
-    font-family: $fuenteTexto;
-    font-size: 1.7rem;
-    font-weight: 500;
-    padding: 1rem;
 }

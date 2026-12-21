@@ -18,12 +18,32 @@
     color: $colorSexto;
 }
 
+
+.redesContacto {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 2rem;
+    margin-top: 2rem;
+    white-space: nowrap;
+
+
+    .logo {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        min-width: 0;
+    }
+
+}
+
 .center {
     @include flex(column, center, null, null);
 }
 
 .tituloForm {
-    @include flex(column, center, null, null);
+    @include flex(row, center, null, null);
     margin-bottom: 2rem;
     font-family: $fuenteTitulo;
     font-size: 3.4rem;

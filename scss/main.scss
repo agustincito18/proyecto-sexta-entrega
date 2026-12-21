@@ -12,14 +12,16 @@
 @use "layout/header";
 @use "layout/main";
 @use "layout/footer";
-@use "layout/contacto";
-@use "layout/proyectos";
-@use "layout/servicios";
 @use "layout/sobre-mi";
+@use "layout/contacto";
+@use "layout/servicios";
+@use "layout/proyectos";
+
+
 
 // Components
 @use "components/boton";
 @use "components/tarjetas";
 
 // Media queries
-@use "mediaqueries/mediaqueries";
+@use "mediaquerys/mediaquerys";

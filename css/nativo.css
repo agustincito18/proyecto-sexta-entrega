@@ -191,13 +191,6 @@
     transition: background-color 0.3s ease, color 0.3s ease, opacity 0.3s ease;
 } */
 
-/* .fotoMain {
-    display: flex;
-    flex-direction: row;
-    justify-content: flex-start;
-    max-width: 100%;
-    height: 500px;
-} */
 
 /* .imgHabilidades {
     max-width: 100%;
@@ -288,13 +281,13 @@
 } */
 
 
-.fontA {
+/* .fontA {
     color: #F1F3F5;
     font-family: 'Figtree', sans-serif;
     font-size: 1.7rem;
     font-weight: 500;
     padding: 1rem;
-}
+} */
 
 
 
@@ -493,7 +486,7 @@
 /* ---------------------------------------------- */
 
 /* Declaracion del origen del grid area */
-.row1 {
+/* .row1 {
     grid-area: historia;
 
 }
@@ -508,7 +501,7 @@
 
 .col3 {
     grid-area: experiencia;
-}
+} */
 
 /* ------------------------------------ */
 
@@ -851,170 +844,167 @@ a {
 } */
 
 /* MEDIA QUERY PARA TABLETS */
-@media (min-width:768px) {
+/* @media (min-width:768px) {
 
     /* Aplicacion de GRID a la seccion de habilidades */
-    .grillaHabilidades {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        grid-template-rows: repeat(3, 1fr);
-        grid-template-areas:
-            "historia historia"
-            "formacion intereses"
-            "experiencia . ";
-    }
+/* .grillaHabilidades {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    grid-template-areas:
+        "historia historia"
+        "formacion intereses"
+        "experiencia . ";
+} */
 
-    /* ---------------------------------------------- */
+/* ---------------------------------------------- */
 
-    /* Header y navegacion */
+/* Header y navegacion */
 
-    header {
-        flex-direction: row;
-        align-items: center;
-
-    }
-
-    ul {
-        flex-direction: row;
-    }
-
-    /* ----------------------------- */
-
-    .sectionMain {
-        flex-direction: column;
-        justify-content: space-evenly;
-    }
-
-
-    .sectionHabilidades {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        grid-template-rows: repeat(2, 1fr);
-        grid-template-areas:
-            "imgHt imgHi"
-            "imgHd . ";
-        justify-content: space-between;
-        align-items: center;
-        text-align: center;
-        padding: 2rem;
-        margin: 5rem;
-        gap: 30px;
-    }
-
-
-    /* Estilo footer */
-
-    .styleFooter {
-        flex-direction: column;
-        max-width: 100%;
-        margin: 0;
-    }
-
-    .articleFooter {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-
-    /* -------------- */
-    .articleMainContac {
-        padding: 2rem;
-        max-width: 100%;
-    }
-
-    .grillaProyectos {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .bloqueServicios {
-        flex-direction: row;
-        align-items: center;
-    }
-
-    .imagenServicios,
-    .contenidoServicios {
-        width: 50%;
-    }
+/* header {
+    flex-direction: row;
+    align-items: center;
 
 }
 
-/* MEDIA QUERY PARA PCS*/
+ul {
+    flex-direction: row;
+} */
 
-@media (min-width:1024px) {
+/* ----------------------------- */
 
-    /* Aplicacion de GRID a la seccion de habilidades */
-    .grillaHabilidades {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        grid-template-rows: repeat(2, 1fr);
-        grid-template-areas:
-            "historia historia historia"
-            "formacion intereses experiencia";
-        justify-content: center;
-        align-items: center;
-        padding: 2rem;
-        gap: 20px;
-    }
-
-    /* ---------------------------------------------- */
-
-    .sectionMain {
-        flex-direction: row;
-        justify-content: space-evenly;
-
-
-    }
-
-    .fotoMain {
-        display: flex;
-        flex-direction: row;
-        justify-content: center;
-        width: 600px;
-        height: 500px;
-    }
-
-    .articleMainContac {
-        display: flex;
-        flex-direction: row;
-        justify-content: center;
-        align-items: center;
-        height: 100%;
-    }
-
-
-
-    .sectionHabilidades {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        grid-template-rows: 1fr;
-        grid-template-areas:
-            "imgHt imgHi imgHd";
-        justify-content: space-between;
-        align-items: center;
-        text-align: center;
-        padding: 2rem;
-        margin: 5rem;
-        gap: 30px;
-    }
-
-    /* Estilo footer */
-
-    .styleFooter {
-        flex-direction: row;
-        align-items: center;
-        max-width: 100%;
-        margin: 0;
-    }
-
-    .articleFooter {
-        flex-direction: column;
-    }
-
-    .grillaProyectos {
-        grid-template-columns: repeat(3, 1fr);
-    }
+/* .sectionMain {
+    flex-direction: column;
+    justify-content: space-evenly;
 }
 
+
+.sectionHabilidades {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-template-areas:
+        "imgHt imgHi"
+        "imgHd . ";
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+    margin: 5rem;
+    gap: 30px;
+} */
+
+
+/* Estilo footer */
+
+/* .styleFooter {
+    flex-direction: column;
+    max-width: 100%;
+    margin: 0;
+}
+
+.articleFooter {
+    flex-direction: column;
+    align-items: flex-start;
+}
 
 
 /* -------------- */
+/* .articleMainContac {
+    padding: 2rem;
+    max-width: 100%;
+}
+
+.grillaProyectos {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.bloqueServicios {
+    flex-direction: row;
+    align-items: center;
+}
+
+.imagenServicios,
+.contenidoServicios {
+    width: 50%;
+} */
+
+*/ */
+/* MEDIA QUERY PARA PCS*/
+
+/* @media (min-width:1024px) {
+
+    /* Aplicacion de GRID a la seccion de habilidades */
+/* .grillaHabilidades {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-template-areas:
+        "historia historia historia"
+        "formacion intereses experiencia";
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    gap: 20px;
+} */
+
+/* ---------------------------------------------- */
+/* 
+.sectionMain {
+    flex-direction: row;
+    justify-content: space-evenly;
+
+
+}
+
+.fotoMain {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 600px;
+    height: 500px;
+}
+
+.articleMainContac {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+
+
+.sectionHabilidades {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 1fr;
+    grid-template-areas:
+        "imgHt imgHi imgHd";
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+    margin: 5rem;
+    gap: 30px;
+} */
+
+/* Estilo footer */
+
+/* .styleFooter {
+    flex-direction: row;
+    align-items: center;
+    max-width: 100%;
+    margin: 0;
+}
+
+.articleFooter {
+    flex-direction: column;
+}
+
+.grillaProyectos {
+    grid-template-columns: repeat(3, 1fr);
+} */
+
+
+*/ --------------

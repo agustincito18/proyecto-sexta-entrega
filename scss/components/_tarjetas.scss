@@ -1,27 +1,5 @@
 @use "../utilities/variables" as *;
-
-
-.sectionHabilidades {
-    @include grid(1fr, 3fr, "imgHt" "imgHi" "imgHd", 30px);
-    justify-content: space-between;
-    align-items: center;
-    text-align: center;
-    padding: 2rem;
-    margin: 5rem;
-}
-
-.imgHt {
-    grid-area: imgHt;
-
-}
-
-.imgHi {
-    grid-area: imgHi;
-}
-
-.imgHd {
-    grid-area: imgHd;
-}
+@use "../utilities/mixins" as *;
 
 .articleHabilidades {
     @include flex(column, center, null, null);
@@ -78,21 +56,4 @@
     height: 200px;
     object-fit: cover;
     display: block;
-}
-
-
-.contenidoProyecto {
-    @include flex(column, null, flex-start, 1.5rem);
-    padding: 2rem;
-
-    h2 {
-        font-family: $fuenteTitulo;
-        font-size: 2.4rem;
-        color: $colorTercero;
-    }
-
-    p {
-        color: $colorSexto;
-        line-height: 1.6;
-    }
 }

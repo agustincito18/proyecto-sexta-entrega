@@ -22,7 +22,6 @@
         font-size: 2rem;
         font-weight: 600px;
         color: $colorCuarto;
-        margin-top: 2rem;
     }
 
     h1 {
@@ -30,20 +29,10 @@
         font-size: 3.4rem;
         font-weight: 600;
         margin-top: 1.25rem;
-        @include flex(row, center, center, 30px);
+        @include flex(column, center, center, 30px);
     }
 
     h1::after {
-        content: "";
-        display: block;
-        width: 100px;
-        height: 3px;
-        background-color: $colorCuarto;
-        margin: 0.8rem auto;
-        border-radius: 2rem;
-    }
-
-    h1::before {
         content: "";
         display: block;
         width: 100px;

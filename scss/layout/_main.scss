@@ -1,12 +1,7 @@
 @use "../utilities/variables" as *;
 @use "../utilities/mixins" as *;
 
-.fotoMain {
-    @include flex(column, null, null, null);
-    object-fit: cover;
-    max-width: 100%;
-    height: 500px;
-}
+
 
 .claseInfo {
     @include flex(column, flex-start, null, null);
@@ -78,21 +73,32 @@
     }
 }
 
-.row1 {
-    grid-area: historia;
+.sectionHabilidades {
+    @include grid(1fr, 3fr, "imgHt" "imgHi" "imgHd", 30px);
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+    margin: 5rem;
+}
+
+.imgHt {
+    grid-area: imgHt;
 
 }
 
-
-
-.col1 {
-    grid-area: formacion;
+.imgHi {
+    grid-area: imgHi;
 }
 
-.col2 {
-    grid-area: intereses;
+.imgHd {
+    grid-area: imgHd;
 }
 
-.col3 {
-    grid-area: experiencia;
+.fontA {
+    color: $colorTercero;
+    font-family: $fuenteTexto;
+    font-size: 1.7rem;
+    font-weight: 500;
+    padding: 1rem;
 }

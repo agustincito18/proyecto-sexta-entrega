@@ -19,6 +19,18 @@ header {
 
 }
 
+img {
+    max-width: 100%;
+    object-fit: cover;
+}
+
+.fotoMain {
+    @include flex(column, null, null, null);
+    object-fit: cover;
+    max-width: 100%;
+    height: 500px;
+}
+
 //--------------
 
 .ul {
@@ -45,7 +57,7 @@ header {
 
             }
 
-            .activo {
+            &.activo {
                 color: $colorSegundo;
                 text-decoration: underline;
                 text-underline-offset: 6px;

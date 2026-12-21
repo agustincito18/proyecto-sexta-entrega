@@ -40,6 +40,22 @@
     max-width: 1100px;
 }
 
+.contenidoProyecto {
+    @include flex(column, null, flex-start, 1.5rem);
+    padding: 2rem;
+
+    h2 {
+        font-family: $fuenteTitulo;
+        font-size: 2.4rem;
+        color: $colorTercero;
+    }
+
+    p {
+        color: $colorSexto;
+        line-height: 1.6;
+    }
+}
+
 .tecnologiasProyecto {
     @include flex(row, null, null, 1rem);
     flex-wrap: wrap;
@@ -52,9 +68,9 @@
         font-family: $fuenteTexto;
         font-size: 1.3rem;
     }
+}
 
-    a {
-        color: $colorTercero;
-        text-decoration: none;
-    }
+a {
+    color: $colorTercero;
+    text-decoration: none;
 }

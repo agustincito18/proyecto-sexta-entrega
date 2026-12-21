@@ -1,6 +1,14 @@
 @use "../utilities/variables" as *;
 @use "../utilities/mixins" as *;
 
+.bloqueServicios {
+    @include flex(column, null, center, 3rem);
+
+    max-width: 1100px;
+    margin: 3rem auto;
+    padding: 2rem;
+}
+
 .contenidoServicios {
     @include flex(column, null, null, 2rem);
 
@@ -8,17 +16,18 @@
         font-family: $fuenteTitulo;
         font-size: 2.8rem;
         color: $colorCuarto;
-    }
 
-    &::after {
-        content: "";
-        display: block;
-        width: 10rem;
-        height: 3px;
-        background-color: $colorCuarto;
-        margin: 0.8rem 0;
-        border-radius: 2rem;
-        margin-top: 2rem;
+
+        &::after {
+            content: "";
+            display: block;
+            width: 10rem;
+            height: 3px;
+            background-color: $colorCuarto;
+            margin: 0.8rem 0;
+            border-radius: 2rem;
+            margin-top: 2rem;
+        }
     }
 
     p,

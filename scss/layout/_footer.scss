@@ -1,6 +1,7 @@
 @use "../utilities/variables" as *;
 @use "../utilities/mixins" as *;
 
+
 .styleFooter {
     font-family: $fuenteTexto;
     font-size: 1.5rem;
@@ -8,16 +9,19 @@
     background-color: $colorPrimero;
     @include flex(column, space-between, flex-start, 20px);
     padding: 3rem;
-
+    width: 100%;
 }
 
-.articleFooter {
+.redesFooter {
     @include flex(column, center, flex-start, null);
     white-space: nowrap;
 
+    div {
+        max-width: 15rem;
+    }
+
     a {
         transition: color 0.3s ease, opacity 0.3s ease;
-
 
         &:hover {
             text-decoration: underline;
@@ -37,7 +41,20 @@
     }
 }
 
+.redesContacto,
+.redesFooter {
+    .logo {
+        width: 100%;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 12px;
+    }
+}
+
 .mapa {
-    max-width: 100%;
-    height: 200px;
+    width: 100%;
+    max-width: 600px;
+    height: 450px;
+    display: block;
 }
